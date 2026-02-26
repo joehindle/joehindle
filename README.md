@@ -1,16 +1,23 @@
-## Hi there 👋
+## Hey there 👋
 
-<!--
-**joehindle/joehindle** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm Joseph, an MSci Computer Science student based in the UK.
 
-Here are some ideas to get you started:
+I enjoy building practical, real-world software and solving problems that make sense outside of just theory.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠 Tech & Interests
+- Software Development
+- Data & Tech Consulting
+- Cyber & Systems
+- Problem Solving & Clean Code
+
+### 🚀 Currently
+- Completing my MSci (graduating July 2026, expected 2:1)
+- Building academic & personal projects
+- Preparing for graduate tech roles (2026 start)
+
+### 📌 A Bit More
+- I like structured thinking and efficient solutions  
+- Always improving fundamentals  
+- Open to different areas across tech  
+
+---
